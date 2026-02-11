@@ -1,16 +1,31 @@
-## Hi there 👋
+## Hi, I'm Raghav 👋
 
-<!--
-**raaaghav7/raaaghav7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BSc Psychology graduate transitioning into Data Analytics & AI  
+📊 Interested in Data Analysis, Machine Learning & Deep Learning  
+🧠 I enjoy working with real-world data, automation, and model evaluation  
 
-Here are some ideas to get you started:
+🚀 Actively preparing projects and seeking internships / entry-level roles
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🔧 Tech Stack
+- Python, Pandas, NumPy  
+- Scikit-learn  
+- TensorFlow / Keras  
+- Matplotlib, Seaborn  
+- Git & GitHub  
+
+---
+
+### 📌 Currently Working On
+- Machine Learning and Deep Learning projects  
+- Medical image analysis using CNNs  
+- OCR-based data extraction and analysis  
+- Strengthening data cleaning and EDA skills  
+
+---
+
+### 📫 Connect with Me
+- LinkedIn: https://www.linkedin.com/in/raghav-lal-33523b3a6/  
+- Email: 7raghavlal@gmail.com
+
